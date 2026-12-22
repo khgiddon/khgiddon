@@ -2,7 +2,7 @@
 
 I'm a Data Science Manager at Meta. Previously, I was VP of Growth & Analytics at [Jobcase](https://www.jobcase.com/). My career has been about using data to make better decisions.
 
-Outside work, I enjoy building software, quantitative explorations, art and chess.
+Outside work, I enjoy building software, quantitative explorations, art and art history, and chess.
 
 ## Selected projects
 
