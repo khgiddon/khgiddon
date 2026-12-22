@@ -1,6 +1,6 @@
 # Hi, I'm Kyle!
 
-I'm a Data Science Manager at Meta. Previously, I was VP of Growth & Analytics at [Jobcase](https://www.jobcase.com/) and a Senior Data Scientist at Instagram. My career has been about using data to make better decisions.
+I'm a Data Science Manager at Meta. Previously, I was VP of Growth & Analytics at [Jobcase](https://www.jobcase.com/). My career has been about using data to make better decisions.
 
 Outside work, I enjoy building software, quantitative explorations, art and chess.
 
